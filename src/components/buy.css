@@ -1,0 +1,46 @@
+.buy-page {
+  display: flex;
+  justify-content: center;
+  padding: 30px;
+}
+
+.buy-card {
+  width: 600px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  border-radius: 12px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.buy-image {
+  width: 100%;
+  height: 300px;
+  object-fit: contain;
+  border-bottom: 1px solid #ccc;
+}
+
+.buy-details {
+  padding: 20px;
+}
+
+.buy-details h2 {
+  margin-bottom: 15px;
+}
+
+.buy-details p {
+  margin: 8px 0;
+}
+
+.buy-thumbs {
+  display: flex;
+  gap: 12px;
+  margin-top: 15px;
+}
+
+.buy-thumbs .thumb {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
